@@ -1,0 +1,57 @@
+{
+  "_comment": "Central config. Binary paths are optional: leave null to auto-detect (env, ../shared/tools, ../2dvids/tools, PATH).",
+  "chrome": {
+    "executablePath": "/usr/bin/google-chrome",
+    "headless": true,
+    "gl": "gl",
+    "fallbackToSoftware": true,
+    "_gl_comment": "gl = hardware GPU (fast, default). swiftshader = software (slow, identical on every machine). egl | vulkan are other hardware paths."
+  },
+  "binaries": {
+    "ffmpeg": null,
+    "ffprobe": null
+  },
+  "defaults": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "duration": 60,
+    "quality": "medium"
+  },
+  "quality": {
+    "low": {
+      "shadowMapSize": 512,
+      "shadows": false,
+      "bloom": false,
+      "bloomScale": 0.5,
+      "msaa": 0,
+      "textureSize": 512,
+      "maxAnisotropy": 1
+    },
+    "medium": {
+      "shadowMapSize": 1024,
+      "shadows": true,
+      "bloom": true,
+      "bloomScale": 0.5,
+      "msaa": 0,
+      "textureSize": 1024,
+      "maxAnisotropy": 2
+    },
+    "high": {
+      "shadowMapSize": 2048,
+      "shadows": true,
+      "bloom": true,
+      "bloomScale": 1.0,
+      "msaa": 4,
+      "textureSize": 1024,
+      "maxAnisotropy": 4
+    }
+  },
+  "encode": {
+    "crf": 19,
+    "preset": "medium",
+    "audioBitrate": "128k",
+    "captureFormat": "jpeg",
+    "_captureFormat_comment": "jpeg = ~7x faster frame capture (q95, then H.264 anyway). png = lossless intermediate."
+  }
+}

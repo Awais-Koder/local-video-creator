@@ -1,0 +1,86 @@
+[
+  {
+    "id": "wifi_at_3am",
+    "channel": "story",
+    "title": "The Roommate Who Never Slept",
+    "premise": "A man notices his roommate is awake at the same time every night, typing. One night he reads the screen: the roommate is writing messages to him, dated two years in the future.",
+    "tags": ["twist", "roommate", "night"]
+  },
+  {
+    "id": "last_voicemail",
+    "channel": "story",
+    "title": "The Last Voicemail",
+    "premise": "A daughter keeps one voicemail from her father. On the anniversary she plays it and hears a sentence she never noticed: a warning about the day she is living right now.",
+    "tags": ["family", "twist", "quiet"]
+  },
+  {
+    "id": "the_extra_chair",
+    "channel": "story",
+    "title": "The Extra Chair",
+    "premise": "Every night a cafe owner sets out one extra chair. A regular asks why. The answer is a promise made twenty years ago.",
+    "tags": ["cafe", "quiet", "twist"]
+  },
+  {
+    "id": "four_minutes_early",
+    "channel": "story",
+    "title": "Four Minutes Early",
+    "premise": "A commuter leaves four minutes earlier every day. A stranger asks him why. He is not early; he is buying time for one conversation.",
+    "tags": ["city", "twist", "kindness"]
+  },
+  {
+    "id": "the_quiet_deal",
+    "channel": "story",
+    "title": "The Quiet Deal",
+    "premise": "Two founders split a company on a napkin at 2 a.m. Years later one of them reads the napkin again and finds a line he never agreed to.",
+    "tags": ["business", "twist", "betrayal"]
+  },
+  {
+    "id": "borrowed_time",
+    "channel": "story",
+    "title": "Borrowed Time",
+    "premise": "A watch repairer lends a customer a watch for one week. The customer notices it runs one minute slow, and that minute keeps saving his life.",
+    "tags": ["quiet", "magic", "twist"]
+  },
+  {
+    "id": "why_ice_floats",
+    "channel": "explainer",
+    "title": "Why Ice Floats",
+    "premise": "Water is the only common liquid whose solid form floats. Three points: the crystal lattice, the density drop of nine percent, and what lakes would do without it.",
+    "tags": ["science", "water", "physics"]
+  },
+  {
+    "id": "why_planes_fly",
+    "channel": "explainer",
+    "title": "How a Wing Really Lifts",
+    "premise": "The popular answer is wrong. Three points: the wing turns the air down, the pressure difference follows from that turn, and lift grows with the square of speed.",
+    "tags": ["science", "flight", "physics"]
+  },
+  {
+    "id": "why_coffee_costs",
+    "channel": "explainer",
+    "title": "Why Your Coffee Costs What It Does",
+    "premise": "One cup, four costs: the bean, the roast, the rent, the labour. Show the split of a four dollar cup with real shares.",
+    "tags": ["money", "coffee", "everyday"]
+  },
+  {
+    "id": "why_sleep_matters",
+    "channel": "explainer",
+    "title": "What Sleep Actually Does",
+    "premise": "Three jobs of sleep: memory sorting, waste clearing in the brain, and hormone timing. Each with one number.",
+    "tags": ["health", "science", "sleep"]
+  },
+  {
+    "id": "five_things_cash",
+    "channel": "list",
+    "title": "Five Things You Never Noticed About Cash",
+    "premise": "Five short facts about paper money: the cotton content, the raised print, the micro text, the average life of a note, and what happens to worn notes.",
+    "tags": ["money", "facts", "everyday"]
+  },
+  {
+    "id": "five_things_laptops",
+    "channel": "list",
+    "title": "Five Things Inside Your Laptop",
+    "premise": "Five parts, one line each: the battery's cycles, the SSD's wear, the fan curve, the RAM speed, and the thermal paste that dries out.",
+    "tags": ["tech", "facts", "hardware"]
+  }
+]

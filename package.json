@@ -1,0 +1,26 @@
+{
+  "name": "videos-creator",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Local generative 3D video studio: AI scripts + Three.js + GSAP + headless Chrome + FFmpeg + voice-over + YouTube/Facebook",
+  "scripts": {
+    "render": "node scripts/render.mjs",
+    "queue": "node scripts/queue.mjs",
+    "watch": "node scripts/queue.mjs --watch",
+    "write": "node scripts/write.mjs",
+    "prompt": "node scripts/write.mjs --print-prompt",
+    "ideas": "node scripts/ideas.mjs",
+    "voice": "node scripts/voice.mjs",
+    "publish": "node scripts/publish.mjs",
+    "db": "node scripts/db.mjs",
+    "verify": "node scripts/verify.mjs",
+    "bench": "node scripts/benchmark.mjs",
+    "still": "node scripts/still.mjs"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "puppeteer-core": "^24.0.0",
+    "three": "^0.187.0"
+  }
+}

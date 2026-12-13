@@ -1,0 +1,19 @@
+{
+  "id": "explainer",
+  "name": "Plain Answers",
+  "about": "A 30-45 second explainer: one question, three clear points, one takeaway, spoken over a bright cafe scene.",
+  "language": "en",
+  "voice": "en-US-AriaNeural",
+  "voiceRate": "+2%",
+  "aspect": "9:16",
+  "duration": [20, 30],
+  "format": "explainer",
+  "tone": "clear, friendly, concrete, no jargon, numbers over adjectives",
+  "set": "cafe",
+  "allowedSets": ["cafe", "room"],
+  "music": "uplifting",
+  "style": { "accent": "#57d0ff", "look": "cool", "caption": "plain" },
+  "hashtags": ["#explained", "#learn", "#3danimation", "#shorts"],
+  "cta": "Follow for one clear answer a day.",
+  "categoryId": "27"
+}

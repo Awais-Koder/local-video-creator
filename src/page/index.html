@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Generative 3D Story Engine</title>
+    <link rel="stylesheet" href="/src/page/overlay.css" />
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: #000;
+        overflow: hidden;
+      }
+      #stage {
+        position: relative;
+        width: 720px;
+        height: 1280px;
+        overflow: hidden;
+        background: #000;
+      }
+      #stage canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="stage">
+      <canvas id="c"></canvas>
+      <div id="overlay"></div>
+    </div>
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "/node_modules/three/build/three.module.js",
+          "three/addons/": "/node_modules/three/examples/jsm/",
+          "gsap": "/node_modules/gsap/index.js"
+        }
+      }
+    </script>
+    <script>
+      // A module that fails to parse stops main.js from running at all, so the
+      // capture loop would wait for a flag that never comes. Catch it here and
+      // fail the job in one second with the real message.
+      addEventListener("error", (e) => {
+        if (!window.__engineError) window.__engineError = String(e.error?.stack || e.message || e);
+      });
+      addEventListener("unhandledrejection", (e) => {
+        if (!window.__engineError) window.__engineError = String(e.reason?.stack || e.reason || e);
+      });
+    </script>
+    <script type="module" src="/src/page/main.js"></script>
+  </body>
+</html>

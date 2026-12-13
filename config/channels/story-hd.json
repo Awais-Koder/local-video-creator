@@ -1,0 +1,19 @@
+{
+  "id": "story-hd",
+  "name": "Night Stories HD",
+  "about": "The same story channel, rendered at 1080x1920 (9:16 HD) instead of 720x1280. Same voice, music and accent: the aspect and the resolution are the only difference.",
+  "language": "en",
+  "voice": "en-US-GuyNeural",
+  "voiceRate": "-4%",
+  "aspect": "9:16-hd",
+  "duration": [16, 24],
+  "format": "story",
+  "tone": "calm, cinematic, second person, short spoken sentences, a twist in the last two lines",
+  "set": "room",
+  "allowedSets": ["room"],
+  "music": "emotional",
+  "style": { "accent": "#ffb15c", "look": "warm", "caption": "box" },
+  "hashtags": ["#story", "#3danimation", "#shortfilm", "#shorts"],
+  "cta": "Follow for one story every night.",
+  "categoryId": "24"
+}

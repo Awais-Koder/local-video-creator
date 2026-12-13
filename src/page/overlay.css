@@ -1,0 +1,283 @@
+/* Overlay typography + layout. Sizes are designed for 720x1280 (9:16). */
+
+@font-face {
+  font-family: "BebasNeue";
+  src: url("/assets/fonts/bebas-neue.woff2") format("woff2");
+  font-weight: 400;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "InterVar";
+  src: url("/assets/fonts/inter.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: block;
+}
+
+#overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  font-family: "InterVar", "Inter", "DejaVu Sans", sans-serif;
+  color: #fff;
+  -webkit-font-smoothing: antialiased;
+  /* channel look: the engine sets --accent and data-captions from meta.style */
+  --accent: #ffb15c;
+  --caption-bg: rgba(6, 8, 12, 0.62);
+}
+
+.ov {
+  position: absolute;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  will-change: opacity, transform;
+}
+
+.ov-inner {
+  transform-origin: center center;
+  will-change: opacity, transform;
+}
+
+/* ---------------------------------------------------------------- positions */
+.pos-top {
+  top: 84px;
+}
+.pos-center {
+  top: 50%;
+  transform: translateY(-50%);
+}
+.pos-bottom {
+  bottom: 210px;
+}
+
+/* --------------------------------------------------------------------- text */
+.ov-text {
+  padding: 0 56px;
+  text-align: center;
+}
+
+.ov-text .ov-inner {
+  max-width: 620px;
+}
+
+.ov-title .ov-inner {
+  font-family: "BebasNeue", "InterVar", sans-serif;
+  font-size: 92px;
+  line-height: 0.92;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  text-shadow:
+    0 4px 26px rgba(0, 0, 0, 0.85),
+    0 1px 3px rgba(0, 0, 0, 0.9);
+}
+
+.ov-body .ov-inner {
+  font-size: 34px;
+  font-weight: 500;
+  line-height: 1.32;
+  text-shadow: 0 3px 18px rgba(0, 0, 0, 0.9);
+}
+
+.ov-kicker .ov-inner {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  color: #ffd7a8;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.9);
+}
+
+.ov-quote .ov-inner {
+  font-family: "BebasNeue", sans-serif;
+  font-size: 62px;
+  line-height: 1;
+  letter-spacing: 0.5px;
+  color: #f4efe6;
+  text-shadow: 0 4px 22px rgba(0, 0, 0, 0.9);
+}
+
+/* ------------------------------------------------------------------ counter */
+.ov-counter {
+  text-align: center;
+}
+
+.counter-label {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 4.5px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.62);
+  margin-bottom: 6px;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
+}
+
+.counter-value {
+  font-family: "InterVar", sans-serif;
+  font-size: 68px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  font-variant-numeric: tabular-nums;
+  text-shadow:
+    0 4px 30px rgba(0, 0, 0, 0.9),
+    0 0 40px rgba(255, 190, 120, 0.18);
+}
+
+.counter-small .counter-value {
+  font-size: 46px;
+}
+.counter-large .counter-value {
+  font-size: 84px;
+}
+
+/* ------------------------------------------------------------------- popups */
+.ov-popup {
+  align-items: center;
+}
+
+/* keep pills off the faces: lower third */
+.ov-popup.pos-center {
+  top: 66%;
+}
+
+.popup-pill {
+  display: inline-block;
+  padding: 16px 30px 18px;
+  border-radius: 999px;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #fff;
+  border: 1.5px solid rgba(255, 255, 255, 0.22);
+  box-shadow:
+    0 18px 44px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(6px);
+  white-space: nowrap;
+}
+
+.kind-info {
+  background: rgba(26, 32, 44, 0.78);
+}
+.kind-success {
+  background: linear-gradient(180deg, #1f9d63, #147a4b);
+  border-color: rgba(160, 255, 205, 0.35);
+  color: #eafff3;
+}
+.kind-fail {
+  background: linear-gradient(180deg, #b3352f, #8a231f);
+  border-color: rgba(255, 170, 160, 0.32);
+  color: #ffe9e6;
+}
+
+/* ----------------------------------------------------------------- captions */
+.ov-caption {
+  bottom: 150px;
+  padding: 0 40px;
+}
+
+.caption-bar {
+  max-width: 620px;
+  padding: 14px 24px;
+  border-radius: 14px;
+  background: var(--caption-bg);
+  font-size: 27px;
+  line-height: 1.32;
+  font-weight: 500;
+  text-align: center;
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+/* caption: "plain" = no box, just strong shadow (bright scenes) */
+#overlay[data-captions="plain"] .caption-bar {
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+  padding: 0;
+  text-shadow:
+    0 2px 10px rgba(0, 0, 0, 0.95),
+    0 0 26px rgba(0, 0, 0, 0.75);
+}
+
+/* the accent also tints the small caption underline */
+#overlay[data-captions="box"] .caption-bar {
+  border-bottom: 3px solid var(--accent);
+}
+
+/* -------------------------------------------------------------------- fades */
+.ov-fade {
+  position: absolute;
+  inset: 0;
+  background: #000;
+  opacity: 1;
+  z-index: 90;
+}
+
+/* ---------------------------------------------------------------- thumbnail */
+.thumb-card {
+  position: absolute;
+  inset: 0;
+  display: none;
+  flex-direction: column;
+  justify-content: flex-end;
+  z-index: 100;
+}
+
+.thumb-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 34%,
+    rgba(0, 0, 0, 0.45) 58%,
+    rgba(0, 0, 0, 0.92) 88%
+  );
+}
+
+.thumb-box {
+  position: relative;
+  padding: 0 56px 110px;
+}
+
+.thumb-kicker {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 7px;
+  color: #ffc98c;
+  margin-bottom: 18px;
+}
+
+.thumb-title {
+  margin: 0;
+  font-family: "BebasNeue", sans-serif;
+  font-weight: 400;
+  font-size: 104px;
+  line-height: 0.9;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #fff;
+  text-shadow: 0 6px 34px rgba(0, 0, 0, 0.9);
+}
+
+.thumb-sub {
+  margin-top: 18px;
+  font-size: 26px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+/* thumbnail mode hides the video overlay completely */
+#overlay.thumb-mode .ov {
+  display: none;
+}
+#overlay.thumb-mode .ov-fade {
+  display: block;
+  opacity: 0 !important;
+}
+#overlay.thumb-mode .thumb-card {
+  display: flex;
+}

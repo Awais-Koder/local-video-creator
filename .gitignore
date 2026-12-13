@@ -1,0 +1,14 @@
+node_modules/
+out/
+data/
+queue/done/
+queue/failed/
+stories/done/
+stories/failed/
+.freebuff/
+.env
+*.log
+*.tmp
+*.mov
+.DS_Store
+Thumbs.db

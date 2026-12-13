@@ -1,0 +1,9 @@
+{
+  "_comment": "YouTube + Facebook publishing. The secrets file is shared with 2dvids when it exists, so the OAuth tokens you already made keep working.",
+  "secretsFile": "../2dvids/studio/ui/.secrets.json",
+  "privacy": "public",
+  "categoryId": "24",
+  "_categoryId_comment": "YouTube category: 24 Entertainment, 27 Education, 28 Science and Tech, 22 People and Blogs.",
+  "madeForKids": false,
+  "defaultTags": ["3d animation", "shorts", "story"]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "list",
+  "name": "Five Things",
+  "about": "A fast counted list: five short items, each with one number or fact, ending on the strongest.",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "voiceRate": "+8%",
+  "aspect": "9:16",
+  "duration": [20, 30],
+  "format": "list",
+  "tone": "quick, punchy, curious, one idea per line, no filler",
+  "set": "room",
+  "allowedSets": ["room", "cafe"],
+  "music": "tense",
+  "style": { "accent": "#b6ff6b", "look": "neutral", "caption": "box" },
+  "hashtags": ["#top5", "#facts", "#3danimation", "#shorts"],
+  "cta": "Follow for a new five every day.",
+  "categoryId": "27"
+}

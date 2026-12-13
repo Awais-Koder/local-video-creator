@@ -1,0 +1,518 @@
+{
+  "meta": {
+    "title": "The Pact",
+    "slug": "startup_pact",
+    "duration": 60,
+    "fps": 30,
+    "resolution": [
+      720,
+      1280
+    ],
+    "quality": "medium",
+    "thumbnail": {
+      "t": 57.6,
+      "title": "KEEP THE ONE WHO STAYED",
+      "subtitle": "A 60-second story"
+    }
+  },
+  "set": {
+    "id": "room",
+    "variant": "night"
+  },
+  "characters": [
+    {
+      "id": "YOU",
+      "model": "mannequin",
+      "color": "#ff7a1a",
+      "at": "seatA"
+    },
+    {
+      "id": "BRO",
+      "model": "mannequin",
+      "color": "#2a7fff",
+      "at": "seatB"
+    },
+    {
+      "id": "F1",
+      "model": "mannequin",
+      "color": "#7f8b99",
+      "at": "line1"
+    },
+    {
+      "id": "F2",
+      "model": "mannequin",
+      "color": "#9a8a7f",
+      "at": "line2"
+    },
+    {
+      "id": "F3",
+      "model": "mannequin",
+      "color": "#8a9a8f",
+      "at": "line3"
+    },
+    {
+      "id": "F4",
+      "model": "mannequin",
+      "color": "#8b8f9c",
+      "at": "line4"
+    },
+    {
+      "id": "F5",
+      "model": "mannequin",
+      "color": "#9c8b91",
+      "at": "line5"
+    }
+  ],
+  "props": [
+    {
+      "id": "laptopYOU",
+      "type": "laptop",
+      "at": "table",
+      "offset": [
+        -0.42,
+        0,
+        -0.28
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "params": {
+        "accent": "#ff9a52",
+        "mode": "code"
+      }
+    },
+    {
+      "id": "laptopBRO",
+      "type": "laptop",
+      "at": "table",
+      "offset": [
+        0.42,
+        0,
+        -0.28
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "params": {
+        "accent": "#4ea9ff",
+        "mode": "chart"
+      }
+    },
+    {
+      "id": "cashA",
+      "type": "cashStack",
+      "at": "table",
+      "offset": [
+        -0.02,
+        0,
+        0.2
+      ],
+      "params": {
+        "bundles": 5
+      }
+    }
+  ],
+  "beats": [
+    {
+      "t": 0,
+      "dur": 1.2,
+      "fade": "in"
+    },
+    {
+      "t": 0,
+      "dur": 12,
+      "action": "type",
+      "who": [
+        "YOU",
+        "BRO"
+      ]
+    },
+    {
+      "t": 0.6,
+      "dur": 1.8,
+      "counter": {
+        "from": 0,
+        "to": 1000000,
+        "label": "THE COMPANY",
+        "format": "money",
+        "pos": "top"
+      },
+      "hold": 2.5
+    },
+    {
+      "t": 1.4,
+      "dur": 2.8,
+      "text": "SIX FRIENDS. ONE DREAM.",
+      "style": "body",
+      "pos": "bottom"
+    },
+    {
+      "t": 3,
+      "dur": 4,
+      "counter": {
+        "from": 1000000,
+        "to": 0,
+        "label": "THE COMPANY",
+        "format": "money",
+        "pos": "top"
+      },
+      "hold": 5.8
+    },
+    {
+      "t": 4.2,
+      "dur": 4,
+      "camera": "push-in",
+      "to": "table"
+    },
+    {
+      "t": 5.2,
+      "dur": 2.2,
+      "popup": "MONEY GONE",
+      "kindHint": "fail",
+      "pos": "center"
+    },
+    {
+      "t": 6.5,
+      "dur": 0.8,
+      "prop": "cashA",
+      "show": false
+    },
+    {
+      "t": 7,
+      "dur": 1.8,
+      "action": "headDown",
+      "who": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ]
+    },
+    {
+      "t": 8,
+      "dur": 3,
+      "action": "leaveThroughDoor",
+      "who": "F1"
+    },
+    {
+      "t": 8.5,
+      "dur": 3.5,
+      "camera": "push-in",
+      "to": "door"
+    },
+    {
+      "t": 9.1,
+      "dur": 3,
+      "action": "leaveThroughDoor",
+      "who": "F2"
+    },
+    {
+      "t": 9.6,
+      "dur": 2.6,
+      "text": "ONE BY ONE, THEY LEFT.",
+      "style": "body",
+      "pos": "bottom"
+    },
+    {
+      "t": 10.2,
+      "dur": 3,
+      "action": "leaveThroughDoor",
+      "who": "F3"
+    },
+    {
+      "t": 11.3,
+      "dur": 3,
+      "action": "leaveThroughDoor",
+      "who": "F4"
+    },
+    {
+      "t": 12.4,
+      "dur": 3,
+      "action": "leaveThroughDoor",
+      "who": "F5"
+    },
+    {
+      "t": 14.3,
+      "dur": 37.5,
+      "action": "type",
+      "who": [
+        "YOU",
+        "BRO"
+      ]
+    },
+    {
+      "t": 14.6,
+      "dur": 3.5,
+      "camera": "pull-back",
+      "to": "table"
+    },
+    {
+      "t": 15.5,
+      "dur": 2.2,
+      "popup": "DAY 1",
+      "kindHint": "info",
+      "pos": "center"
+    },
+    {
+      "t": 15.5,
+      "dur": 1.7,
+      "popup": "REJECTED",
+      "kindHint": "fail",
+      "pos": "center"
+    },
+    {
+      "t": 17.5,
+      "dur": 1.7,
+      "popup": "REJECTED",
+      "kindHint": "fail",
+      "pos": "center"
+    },
+    {
+      "t": 19.5,
+      "dur": 1.7,
+      "popup": "REJECTED",
+      "kindHint": "fail",
+      "pos": "center"
+    },
+    {
+      "t": 21.5,
+      "dur": 2.2,
+      "popup": "DAY 45 · STILL CODING",
+      "kindHint": "info",
+      "pos": "center"
+    },
+    {
+      "t": 23,
+      "dur": 5,
+      "camera": "orbit",
+      "to": "table"
+    },
+    {
+      "t": 23.6,
+      "dur": 2.2,
+      "popup": "REJECTED · 41st TIME",
+      "kindHint": "fail",
+      "pos": "center"
+    },
+    {
+      "t": 26,
+      "dur": 8,
+      "counter": {
+        "from": 0,
+        "to": 12400,
+        "label": "REVENUE",
+        "format": "money",
+        "pos": "top"
+      },
+      "hold": 8
+    },
+    {
+      "t": 26.6,
+      "dur": 3,
+      "popup": "DAY 90 · FIRST SALE +$120",
+      "kindHint": "success",
+      "pos": "center"
+    },
+    {
+      "t": 30,
+      "dur": 3,
+      "text": "ONE CUSTOMER. THEN TWO.",
+      "style": "body",
+      "pos": "bottom"
+    },
+    {
+      "t": 34.6,
+      "dur": 3,
+      "camera": "close-up",
+      "to": "BRO"
+    },
+    {
+      "t": 35.2,
+      "dur": 3.4,
+      "text": "BRO STAYED.",
+      "style": "title",
+      "pos": "center"
+    },
+    {
+      "t": 37,
+      "dur": 6,
+      "counter": {
+        "from": 12400,
+        "to": 486000,
+        "label": "REVENUE",
+        "format": "money",
+        "pos": "top"
+      },
+      "hold": 6.2
+    },
+    {
+      "t": 39,
+      "dur": 4,
+      "camera": "pull-back",
+      "to": "table"
+    },
+    {
+      "t": 41.6,
+      "dur": 2.4,
+      "popup": "DAY 180 · $486K",
+      "kindHint": "success",
+      "pos": "center"
+    },
+    {
+      "t": 43,
+      "dur": 3,
+      "text": "ONE YEAR LATER.",
+      "style": "title",
+      "pos": "center"
+    },
+    {
+      "t": 44.5,
+      "dur": 5,
+      "counter": {
+        "from": 0,
+        "to": 1000000,
+        "label": "THE COMPANY",
+        "format": "money",
+        "pos": "top"
+      },
+      "hold": 10.5
+    },
+    {
+      "t": 45,
+      "dur": 3.4,
+      "camera": "push-in",
+      "to": "table"
+    },
+    {
+      "t": 45,
+      "dur": 0.8,
+      "prop": "cashA",
+      "show": true
+    },
+    {
+      "t": 45.6,
+      "dur": 2.6,
+      "popup": "BACK TO $1,000,000",
+      "kindHint": "success",
+      "pos": "center"
+    },
+    {
+      "t": 47.5,
+      "dur": 3.5,
+      "action": "enterDoor",
+      "who": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "to": "doorway"
+    },
+    {
+      "t": 48,
+      "dur": 3.5,
+      "camera": "static",
+      "to": "door"
+    },
+    {
+      "t": 49.2,
+      "dur": 2.2,
+      "popup": {
+        "text": "THEY CAME BACK.",
+        "kind": "info",
+        "pos": "bottom"
+      },
+      "kindHint": "info",
+      "pos": "center"
+    },
+    {
+      "t": 50,
+      "dur": 2.2,
+      "action": "stand",
+      "who": "YOU",
+      "to": "doorInside"
+    },
+    {
+      "t": 52.5,
+      "dur": 1,
+      "prop": "door",
+      "open": false
+    },
+    {
+      "t": 52.8,
+      "dur": 2.2,
+      "popup": "NOT TODAY.",
+      "kindHint": "fail",
+      "pos": "center"
+    },
+    {
+      "t": 53,
+      "hide": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ]
+    },
+    {
+      "t": 53.5,
+      "dur": 2,
+      "action": "walk",
+      "who": "YOU",
+      "to": "stageL"
+    },
+    {
+      "t": 53.5,
+      "dur": 2,
+      "action": "stand",
+      "who": "BRO",
+      "to": "stageR"
+    },
+    {
+      "t": 54.5,
+      "dur": 2,
+      "camera": "pull-back",
+      "to": "stageMid"
+    },
+    {
+      "t": 55.8,
+      "dur": 3.6,
+      "action": "handshake",
+      "who": [
+        "YOU",
+        "BRO"
+      ]
+    },
+    {
+      "t": 56,
+      "dur": 1.8,
+      "spotlight": {
+        "on": true,
+        "target": "stageMid",
+        "intensity": 0.65
+      }
+    },
+    {
+      "t": 57,
+      "dur": 3,
+      "text": "KEEP THE ONE WHO STAYED.",
+      "style": "title",
+      "pos": "bottom",
+      "hold": true
+    },
+    {
+      "t": 58.7,
+      "dur": 1.3,
+      "fade": "out"
+    }
+  ],
+  "voiceover": [],
+  "music": null
+}

@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "title": "The Long Way",
+    "duration": 18,
+    "fps": 30,
+    "resolution": [720, 1280],
+    "quality": "medium",
+    "music": "emotional",
+    "channel": "story",
+    "style": { "accent": "#ffb15c", "look": "night", "caption": "box" },
+    "voice": "en-US-GuyNeural",
+    "voiceRate": "-4%",
+    "thumbnail": { "t": 6, "title": "THE LONG WAY", "subtitle": "Night Stories" },
+    "slug": "street_proof"
+  },
+  "set": { "id": "street" },
+  "characters": [
+    { "id": "HOST", "model": "mannequin", "color": "#cfd6df", "height": 1, "at": "stageL", "facing": "center", "label": "YOU" },
+    { "id": "GUEST", "model": "mannequin", "color": "#5b8ec4", "height": 1, "at": "stageR", "facing": "center", "label": "BRO" }
+  ],
+  "props": [],
+  "beats": [
+    { "t": 0, "dur": 0.7, "fade": "in" },
+    { "t": 0.3, "dur": 2.2, "text": "THE LONG WAY", "style": "title", "pos": "top" },
+    { "t": 1.0, "dur": 2.4, "camera": "push-in", "to": "stageMid", "dist": 9 },
+    { "t": 3.4, "dur": 2.4, "camera": "pan", "to": "signSafe", "dist": 6 },
+    { "t": 5.8, "dur": 2.4, "camera": "pan", "to": "signRisk", "dist": 6 },
+    { "t": 8.2, "dur": 2.4, "camera": "pull-back", "to": "center", "dist": 13 },
+    { "t": 8.6, "dur": 5.0, "action": "walk", "who": "HOST", "to": "doorInside" },
+    { "t": 11.0, "dur": 1.8, "action": "wave", "who": "GUEST" },
+    { "t": 13.6, "dur": 1.6, "action": "lookAtCamera", "who": "GUEST" },
+    { "t": 15.0, "dur": 2.6, "camera": "pan", "to": "door", "dist": 11 },
+    { "t": 15.4, "dur": 1.8, "text": "FOLLOW FOR MORE", "style": "title", "pos": "top" },
+    { "t": 16.8, "dur": 1.2, "fade": "out" }
+  ],
+  "voiceover": [
+    { "t": 0.9, "line": "Two men leave the same house, in the same rain." },
+    { "t": 5.4, "line": "One road says safe. The other says risk." },
+    { "t": 10.2, "line": "The safe road is flat, and it ends early." },
+    { "t": 14.6, "line": "Follow for one story every night." }
+  ]
+}
