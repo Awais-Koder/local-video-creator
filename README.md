@@ -359,3 +359,25 @@ mannequin fallback.
 | QC says `duration` | the narration is longer than the film; the film is extended automatically, render again |
 | Text looks plain | check `assets/fonts/*.woff2` exist (Bebas Neue + Inter) |
 | A beat does nothing | look for `[engine] ... skipped` in the log and in `meta.txt` |
+
+## 14. Put it on GitHub
+
+The repo is already a git repo on branch `main`, with one commit. Rendered
+films, the database, `node_modules` and every `.env` stay out of git (see
+`.gitignore`).
+
+```bash
+# first time: create an empty repo on github.com, then
+git remote add origin git@github.com:<your-name>/videos-creator.git
+git push -u origin main
+```
+
+After a clone, install and run:
+
+```bash
+npm install          # three, gsap, puppeteer-core
+cp .env.example .env # add OPENROUTER_API_KEY if you want the AI writer
+npm run render -- stories/one_chair_two_dreams.json
+```
+
+You also need FFmpeg and a Chrome build; see section 2.
